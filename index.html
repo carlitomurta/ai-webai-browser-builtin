@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web AI Demo - Carlito Murta</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Web AI Demo - Study of built-in AI</h1>
+
+      <form id="question-form">
+        <div class="parameters">
+          <div class="param-group">
+            <label for="temperature"
+              >Temperature: <span id="temp-value" class="value-display"></span
+            ></label>
+            <input
+              type="range"
+              id="temperature"
+              name="temperature"
+              step="0.1"
+            />
+            <div class="param-description">
+              Controls the creativity of responses. Low values = more focused,
+              high values = more creative
+            </div>
+          </div>
+
+          <div class="param-group">
+            <label for="topK"
+              >Top K: <span id="topk-value" class="value-display"></span
+            ></label>
+            <input type="number" id="topK" name="topK" />
+            <div class="param-description">
+              Limits the selection of K most probably words. Low value = more
+              probably
+            </div>
+          </div>
+        </div>
+
+        <label for="question">Talk here:</label>
+        <textarea
+          name="question"
+          id="question"
+          placeholder="Type your question here..."
+        ></textarea>
+
+        <button type="submit" id="ask-button">Submit</button>
+      </form>
+
+      <div id="output"></div>
+
+      <footer class="copyright">
+        Carlito Murta - Case of study in built-in Web AI models
+        </br>
+        </br>
+        References: <a href="https://developer.chrome.com/docs/ai/built-in/overview" rel="noopener noreferrer" target="_blank">Google Chrome Developer Built-in AI Guide</a>
+      </footer>
+    </div>
+
+    <script type="module" src="./index.js"></script>
+  </body>
+</html>
